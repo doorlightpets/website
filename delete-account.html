@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Delete your account · Doorlight</title>
+<meta name="theme-color" content="#13213C">
+<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.min.js"></script>
+<style>@font-face{font-family:'Alexandria';font-style:normal;font-weight:400;font-display:swap;src:url(/alexandria-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:600;font-display:swap;src:url(/alexandria-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:700;font-display:swap;src:url(/alexandria-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:400;font-display:swap;src:url(/alexandria-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:600;font-display:swap;src:url(/alexandria-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:700;font-display:swap;src:url(/alexandria-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{--night:#13213C;--amber:#FFB547;--warm:#FFF6E6;--dusk:#A9BCE3;
+  --bg:#FFF6E6;--surface:#FFFFFF;--ink:#13213C;--ink2:#4D5873;--line:#E6D9C2;--arch:#13213C;--link:#13213C;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A30;--surface:#1B2B4A;--ink:#FFF6E6;--ink2:#A9BCE3;--line:#2C3F66;--arch:#FFF6E6;--link:#FFB547;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1A30;--surface:#1B2B4A;--ink:#FFF6E6;--ink2:#A9BCE3;--line:#2C3F66;--arch:#FFF6E6;--link:#FFB547;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Alexandria,"Segoe UI",Tahoma,system-ui,sans-serif}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.lockup{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-weight:600;font-size:22px;letter-spacing:-.02em}
+.lockup svg{width:38px;height:38px}
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--ink2);font-size:15px}
+footer .row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer a{color:var(--ink2)}
+
+.bar{border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+.bar a.home{font-size:15px;color:var(--ink2)}
+main.doc{padding:48px 0 64px}
+main.doc .wrap{max-width:760px}
+.doc h1{font-size:clamp(32px,5vw,44px);letter-spacing:-.02em;line-height:1.15;margin:0 0 8px;font-weight:600}
+.doc .meta{color:var(--ink2);margin:0 0 32px}
+.doc h2{font-size:22px;margin:40px 0 10px;font-weight:600}
+.doc p,.doc li{color:var(--ink)}
+.doc ul{padding-inline-start:22px}
+.doc li{margin:6px 0}
+.doc table{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:15.5px}
+.doc th,.doc td{text-align:start;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{font-weight:600;background:var(--surface)}
+.tablewrap{overflow-x:auto}
+.todo{background:#FFEBC7;color:#13213C;border-radius:6px;padding:1px 6px}
+.form label{display:block;font-weight:600;margin:20px 0 6px}
+.form input{width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit}
+.form button{width:100%;min-height:52px;margin-top:14px;border:0;border-radius:14px;background:#13213C;color:#FFF6E6;font:600 16px Alexandria,system-ui,sans-serif;cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .form button{background:#FFB547;color:#13213C}}
+.form button.danger{background:#B42318;color:#fff}
+.msg{margin-top:16px;font-weight:600}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="lockup" href="/" aria-label="Doorlight home"><svg class="" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M24 86 V42 A26 26 0 0 1 76 42 V86 Z" fill="#FFB547"/><path d="M17 86 V42 A33 33 0 0 1 83 42 V86" fill="none" style="stroke:var(--arch)" stroke-width="5" stroke-linecap="round"/><path d="M41 86 C41 74 44 66 50 66 C56 66 59 74 59 86 Z" fill="#13213C"/><circle cx="50" cy="60" r="7" fill="#13213C"/><path d="M43.5 57 L44.5 49 L49 54 Z" fill="#13213C"/><path d="M56.5 57 L55.5 49 L51 54 Z" fill="#13213C"/><path d="M58 84 C66 85 69 78 65 73" fill="none" stroke="#13213C" stroke-width="3" stroke-linecap="round"/></svg><span>doorlight</span></a><a class="home" href="/">Home</a></div></header>
+<main class="doc" id="main"><div class="wrap">
+
+<h1>Delete your Doorlight account</h1>
+<p class="meta">This removes your account, adopter profile, saved pets, and applications. Some safety records are kept for the periods in our <a href="/privacy">Privacy Policy</a>. This cannot be undone. You can also delete your account in the app, under Profile.</p>
+<div class="form">
+<section id="step-email"><label for="email">Email you use in the app</label><input id="email" type="email" autocomplete="email"><button id="send" type="button">Send me a code</button></section>
+<section id="step-code" hidden><label for="code">6-digit code from your email</label><input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6"><button id="verify" type="button">Verify</button></section>
+<section id="step-confirm" hidden><p>You’re signed in. Delete your account now?</p><button id="delete" class="danger" type="button">Delete my account</button></section>
+<p class="msg" id="msg" role="status" aria-live="polite"></p>
+</div>
+<script>
+  const db = supabase.createClient('https://wemehcwdpvwxijxwufkp.supabase.co', 'sb_publishable_YIUMYCSqfaiiZsZv8m6Gmw_TWWwt1BB');
+  const $ = (id) => document.getElementById(id);
+  const show = (id) => ['step-email', 'step-code', 'step-confirm'].forEach((s) => { $(s).hidden = s !== id; });
+  const say = (t) => { $('msg').textContent = t; };
+  let email = '';
+  $('send').onclick = async () => {
+    email = $('email').value.trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say('Enter a valid email address.');
+    const { error } = await db.auth.signInWithOtp({ email, options: { shouldCreateUser: false } });
+    if (error) return say('We could not send a code. Check the address and try again.');
+    say(''); show('step-code');
+  };
+  $('verify').onclick = async () => {
+    const { error } = await db.auth.verifyOtp({ email, token: $('code').value.trim(), type: 'email' });
+    if (error) return say('That code did not work. Check it or send a new one.');
+    say(''); show('step-confirm');
+  };
+  $('delete').onclick = async () => {
+    const { error } = await db.functions.invoke('delete-account', { method: 'POST' });
+    if (error) return say('Something went wrong. Email hello@doorlightpets.com and we’ll delete it for you.');
+    await db.auth.signOut();
+    show(''); say('Your account has been deleted.');
+  };
+</script>
+
+</div></main>
+<footer><div class="wrap row"><span>© 2026 Doorlight FZC LLC · A licensed UAE company</span><nav aria-label="Legal"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/rescue-terms">Rescue Partner Terms</a><a href="/delete-account">Delete your account</a><a href="mailto:hello@doorlightpets.com">hello@doorlightpets.com</a></nav></div></footer>
+</body>
+</html>

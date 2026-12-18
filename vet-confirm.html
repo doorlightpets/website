@@ -1,0 +1,132 @@
+<!doctype html> <html lang="en" dir="ltr"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"> <title>Confirm a vet reference · Doorlight</title><meta name="robots" content="noindex"> <meta name="theme-color" content="#13213C"> <link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"> <style>@font-face{font-family:'Alexandria';font-style:normal;font-weight:400;font-display:swap;src:url(/alexandria-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC} @font-face{font-family:'Alexandria';font-style:normal;font-weight:600;font-display:swap;src:url(/alexandria-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC} @font-face{font-family:'Alexandria';font-style:normal;font-weight:700;font-display:swap;src:url(/alexandria-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC} @font-face{font-family:'Alexandria';font-style:normal;font-weight:400;font-display:swap;src:url(/alexandria-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD} @font-face{font-family:'Alexandria';font-style:normal;font-weight:600;font-display:swap;src:url(/alexandria-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD} @font-face{font-family:'Alexandria';font-style:normal;font-weight:700;font-display:swap;src:url(/alexandria-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD} :root{--night:#13213C;--amber:#FFB547;--warm:#FFF6E6;--dusk:#A9BCE3; --bg:#FFF6E6;--surface:#FFFFFF;--ink:#13213C;--ink2:#4D5873;--line:#E6D9C2;--arch:#13213C;--link:#13213C;color-scheme:light} @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A30;--surface:#1B2B4A;--ink:#FFF6E6;--ink2:#A9BCE3;--line:#2C3F66;--arch:#FFF6E6;--link:#FFB547;color-scheme:dark}} :root[data-theme="dark"]{--bg:#0F1A30;--surface:#1B2B4A;--ink:#FFF6E6;--ink2:#A9BCE3;--line:#2C3F66;--arch:#FFF6E6;--link:#FFB547;color-scheme:dark} *,*::before,*::after{box-sizing:border-box} html{-webkit-text-size-adjust:100%} body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Alexandria,"Segoe UI",Tahoma,system-ui,sans-serif} a{color:var(--link)} :focus-visible{outline:3px solid var(--amber);outline-offset:3px} .wrap{max-width:1080px;margin:0 auto;padding:0 24px} .lockup{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-weight:600;font-size:22px;letter-spacing:-.02em} .lockup svg{width:38px;height:38px} .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap} footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--ink2);font-size:15px} footer .row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between} footer nav{display:flex;flex-wrap:wrap;gap:8px 22px} footer a{color:var(--ink2)} .bar{border-bottom:1px solid var(--line)} .bar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px} .bar a.home{font-size:15px;color:var(--ink2)} main.doc{padding:48px 0 64px} main.doc .wrap{max-width:760px} .doc h1{font-size:clamp(32px,5vw,44px);letter-spacing:-.02em;line-height:1.15;margin:0 0 8px;font-weight:600} .doc .meta{color:var(--ink2);margin:0 0 32px} .doc h2{font-size:22px;margin:40px 0 10px;font-weight:600} .doc p,.doc li{color:var(--ink)} .doc ul{padding-inline-start:22px} .doc li{margin:6px 0} .doc table{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:15.5px} .doc th,.doc td{text-align:start;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)} .doc th{font-weight:600;background:var(--surface)} .tablewrap{overflow-x:auto} .todo{background:#FFEBC7;color:#13213C;border-radius:6px;padding:1px 6px} .form label{display:block;font-weight:600;margin:20px 0 6px} .form input{width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit} .form button{width:100%;min-height:52px;margin-top:14px;border:0;border-radius:14px;background:#13213C;color:#FFF6E6;font:600 16px Alexandria,system-ui,sans-serif;cursor:pointer} @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .form button{background:#FFB547;color:#13213C}} .form button.danger{background:#B42318;color:#fff} .msg{margin-top:16px;font-weight:600} [hidden]{display:none!important} .form label.check{display:flex;gap:12px;align-items:flex-start;margin:12px 0;font-weight:400}.form label.check input{width:22px;height:22px;min-height:0;margin-top:3px;flex:0 0 22px;accent-color:#13213C}.form textarea{width:100%;min-height:96px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit}.card{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:6px 20px 14px;margin:18px 0}.card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:12px 0}.card dt{color:var(--ink2)}.card dd{margin:0}.form button.link{background:none;color:var(--link);text-decoration:underline;width:auto;padding:0;min-height:44px}.form select{width:100%;min-height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit}.form fieldset{border:0;padding:0;margin:20px 0 0;min-width:0}.form legend{font-weight:600;margin:0 0 6px;padding:0}.since{display:flex;gap:12px}.since select{flex:1}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.err{color:#B42318;font-weight:600}.lang{margin:0 0 20px}.lang button{width:auto;padding:0 16px;min-height:40px;margin:0}.hint{color:var(--ink2);font-size:15px;margin:4px 0 0} </style> </head> <body> <header class="bar"><div class="wrap"><a class="lockup" href="/" aria-label="Doorlight home"><svg class="" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M24 86 V42 A26 26 0 0 1 76 42 V86 Z" fill="#FFB547"/><path d="M17 86 V42 A33 33 0 0 1 83 42 V86" fill="none" style="stroke:var(--arch)" stroke-width="5" stroke-linecap="round"/><path d="M41 86 C41 74 44 66 50 66 C56 66 59 74 59 86 Z" fill="#13213C"/><circle cx="50" cy="60" r="7" fill="#13213C"/><path d="M43.5 57 L44.5 49 L49 54 Z" fill="#13213C"/><path d="M56.5 57 L55.5 49 L51 54 Z" fill="#13213C"/><path d="M58 84 C66 85 69 78 65 73" fill="none" stroke="#13213C" stroke-width="3" stroke-linecap="round"/></svg><span>doorlight</span></a><a class="home" href="/">Home</a></div></header> <main class="doc form" id="main"><div class="wrap">
+<p class="lang"><button type="button" id="lang"></button></p>
+<h1 id="h"></h1>
+<div id="app"><p id="loading"></p></div>
+<p class="hint" id="q"></p>
+</div></main>
+<script>
+(function(){
+var D={"en": {"dir": "ltr", "other": "العربية", "title": "Confirm a vet reference", "loading": "Opening your link…", "intro": "Doorlight is a free app in the UAE where people adopt cats and dogs from verified rescues. People who rescue animals in their own name can list them once their vet confirms they know them.", "asking": "Who is asking", "rescuer": "Name", "phone": "Mobile", "rescue": "Rescue name on Doorlight", "area": "Area", "vet": "Vet they named", "clinic": "Your clinic", "tick": "Please tick each statement that is true:", "s1": "This person is a client of our clinic.", "s2": "Our clinic has treated animals this person rescued.", "s3": "To my knowledge, the animals they bring to us receive appropriate veterinary care, such as vaccination, microchipping, and spaying or neutering when old enough.", "fullName": "Your full name", "licence": "Your vet licence number (optional)", "since": "Client since (optional)", "month": "Month", "year": "Year", "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "e_invalid_date": "Please choose both the month and the year, and not a date in the future.", "animals": "Animals seen for them in the last 12 months (about, optional)", "note": "Anything Doorlight should know (optional)", "agree": "By signing, I confirm that Doorlight may contact the clinic about this reference; that it reflects only my professional knowledge of this person as a client of the clinic; that the clinic and I accept no responsibility for their actions, for any animal they rehome, or for any adoption; and that I can withdraw it at any time.", "sign": "Type your full name again to sign", "confirm": "Confirm the reference", "dontKnow": "I do not know this person", "declineTitle": "You do not know this person", "declineNote": "Anything you’d like to add (optional)", "decline": "Tell Doorlight", "back": "Back", "expires": "This link works once and expires on {d}.", "privacy": "Doorlight uses your answers only to verify this rescuer. We keep them while the rescuer is verified, plus 12 months, and do not show them to adopters or to the rescuer. See our <a href=\"/privacy\">Privacy Policy</a>.", "done_confirmed": "Thank you. Your reference is confirmed. We’ve emailed the clinic a link to withdraw it if you ever need to.", "done_declined": "Thank you for letting us know. The rescuer will not be verified with your clinic.", "st_confirmed": "This reference has already been confirmed. To withdraw it, use the link in our thank-you email.", "st_declined": "This request has already been answered.", "st_expired": "This link has expired. The rescuer can ask Doorlight to send a new one.", "st_cancelled": "This link was replaced by a newer one. Please use the latest email from Doorlight.", "st_withdrawn": "This reference was withdrawn.", "wTitle": "Withdraw a vet reference", "wIntro": "You confirmed a vet reference through Doorlight. If you withdraw it, Doorlight hides the rescuer’s listings until they send a new reference.", "wReason": "Reason (optional, Doorlight only)", "withdraw": "Withdraw the reference", "wDone": "The reference is withdrawn. The rescuer’s listings are hidden until they send a new reference.", "e_invalid_link": "This link does not work. Please open the latest email from Doorlight, or write to hello@doorlightpets.com.", "e_already_answered": "This request has already been answered.", "e_link_expired": "This link has expired.", "e_confirmation_required": "Please tick the three statements and the confirmation to continue.", "e_vet_name_required": "Please add your full name.", "e_signature_mismatch": "The name you typed to sign must match your full name.", "e_invalid_number": "Please give the number of animals as a whole number.", "e_too_long": "Please shorten your full name.", "e_network": "We could not reach Doorlight. Check your connection and try again.", "e_env": "This link is not active yet. Please write to hello@doorlightpets.com.", "questions": "Questions: <a href=\"mailto:hello@doorlightpets.com\">hello@doorlightpets.com</a>"}, "ar": {"dir": "rtl", "other": "English", "title": "تأكيد تزكية بيطرية", "loading": "جارٍ فتح الرابط…", "intro": "دورلايت تطبيق مجاني في دولة الإمارات لتبنّي القطط والكلاب من جهات إنقاذ موثّقة. ويمكن لمن ينقذ الحيوانات باسمه الشخصي أن يعرضها بعد أن يؤكد طبيبه البيطري معرفته به.", "asking": "صاحب الطلب", "rescuer": "الاسم", "phone": "الهاتف المتحرك", "rescue": "اسم جهة الإنقاذ في دورلايت", "area": "المنطقة", "vet": "الطبيب الذي ذكره", "clinic": "عيادتكم", "tick": "يُرجى وضع علامة أمام كل عبارة صحيحة:", "s1": "صاحب الطلب أحد عملاء عيادتنا.", "s2": "عالجت عيادتنا حيوانات أنقذها صاحب الطلب.", "s3": "بحسب المعلومات المتوافرة لدينا، تتلقى الحيوانات التي يُحضرها صاحب الطلب إلى عيادتنا رعايةً بيطريةً مناسبة، كالتطعيم وتركيب الشريحة الإلكترونية والتعقيم عند بلوغها السنّ المناسبة.", "fullName": "اسمك الكامل", "licence": "رقم ترخيصك البيطري (اختياري)", "since": "عميل منذ (اختياري)", "month": "الشهر", "year": "السنة", "months": ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"], "e_invalid_date": "يُرجى اختيار الشهر والسنة معاً، على ألا يكون التاريخ في المستقبل.", "animals": "عدد الحيوانات التي عاينتموها له خلال آخر اثني عشر شهراً (تقريباً، اختياري)", "note": "أي معلومة تودّون إطلاع دورلايت عليها (اختياري)", "agree": "بتوقيعي أؤكد أنه يجوز لدورلايت التواصل مع العيادة بشأن هذه التزكية، وأنها لا تعبّر إلا عن معرفتي المهنية بصاحب الطلب بصفته عميلاً للعيادة، وأنني والعيادة لا نتحمّل أي مسؤولية عن تصرفاته أو عن أي حيوان يجد له بيتاً أو عن أي عملية تبنٍّ، وأنه يمكنني سحبها في أي وقت.", "sign": "اكتب اسمك الكامل مرة أخرى للتوقيع", "confirm": "تأكيد التزكية", "dontKnow": "لا أعرف هذا الشخص", "declineTitle": "لا تعرفون هذا الشخص", "declineNote": "أي إضافة تودّون ذكرها (اختياري)", "decline": "إبلاغ دورلايت", "back": "رجوع", "expires": "يعمل هذا الرابط مرة واحدة، وتنتهي صلاحيته في {d}.", "privacy": "يستخدم دورلايت إجاباتكم للتحقق من صاحب الطلب فقط، ويحتفظ بها طوال مدة توثيقه وبعدها اثني عشر شهراً، ولا يعرضها على المتبنّين ولا على صاحب الطلب. راجعوا <a href=\"/privacy\">سياسة الخصوصية</a>.", "done_confirmed": "شكراً لكم. تم تأكيد التزكية، وأرسلنا إلى العيادة رابطاً لسحبها إن احتجتم إلى ذلك يوماً.", "done_declined": "شكراً لإبلاغنا. لن يُوثَّق صاحب الطلب عبر عيادتكم.", "st_confirmed": "تم تأكيد هذه التزكية سابقاً. لسحبها استخدموا الرابط الوارد في رسالة الشكر.", "st_declined": "تمت الإجابة عن هذا الطلب سابقاً.", "st_expired": "انتهت صلاحية هذا الرابط. يمكن لصاحب الطلب أن يطلب من دورلايت إرسال رابط جديد.", "st_cancelled": "استُبدل هذا الرابط برابط أحدث. يُرجى استخدام آخر رسالة من دورلايت.", "st_withdrawn": "تم سحب هذه التزكية.", "wTitle": "سحب تزكية بيطرية", "wIntro": "أكّدتم تزكية بيطرية عبر دورلايت. إن سحبتموها، يُخفي دورلايت إعلانات صاحب الطلب إلى أن يقدّم تزكية جديدة.", "wReason": "السبب (اختياري، لدورلايت فقط)", "withdraw": "سحب التزكية", "wDone": "تم سحب التزكية، وأُخفيت إعلانات صاحب الطلب إلى أن يقدّم تزكية جديدة.", "e_invalid_link": "هذا الرابط لا يعمل. يُرجى فتح آخر رسالة من دورلايت، أو مراسلتنا على hello@doorlightpets.com.", "e_already_answered": "تمت الإجابة عن هذا الطلب سابقاً.", "e_link_expired": "انتهت صلاحية هذا الرابط.", "e_confirmation_required": "يُرجى وضع علامة أمام العبارات الثلاث وأمام التأكيد للمتابعة.", "e_vet_name_required": "يُرجى كتابة اسمك الكامل.", "e_signature_mismatch": "يجب أن يطابق الاسم الذي كتبته للتوقيع اسمك الكامل.", "e_invalid_number": "يُرجى كتابة عدد الحيوانات رقماً صحيحاً.", "e_too_long": "يُرجى اختصار اسمك الكامل.", "e_network": "تعذّر الوصول إلى دورلايت. تحقّقوا من الاتصال وحاولوا مجدداً.", "e_env": "هذا الرابط غير مفعّل بعد. يُرجى مراسلتنا على hello@doorlightpets.com.", "questions": "للاستفسار: <a href=\"mailto:hello@doorlightpets.com\">hello@doorlightpets.com</a>"}};
+var ENVS={staging:{"url": "https://ytsptxlbfmatfelqnied.supabase.co", "key": "sb_publishable_rBaOGY3tk9o24aqR1RH0Yw_EzcMyszQ"},production:null};
+var p=new URLSearchParams(location.hash.slice(1));
+var local=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+var cfg=p.get('e')==='local'&&local?{url:p.get('u'),key:p.get('k')}:ENVS[p.get('e')||'production'];
+var tok=p.get('t'),wtok=p.get('w');
+var lang=(navigator.language||'en').slice(0,2)==='ar'?'ar':'en';
+try{lang=localStorage.getItem('dl-lang')||lang}catch(e){}
+// The link in each language's part of the email says which language to open in.
+if(p.get('l')==='ar'||p.get('l')==='en')lang=p.get('l');
+var state={view:'loading',data:null,err:null,done:null};
+function t(k){return D[lang][k]||D.en[k]||k}
+// Arabic-Indic and Persian digits typed on an Arabic keyboard count as 0-9.
+function ascii(s){return String(s==null?'':s).replace(/[٠-٩]/g,function(d){return d.charCodeAt(0)-0x660}).replace(/[۰-۹]/g,function(d){return d.charCodeAt(0)-0x6F0})}
+function nowYM(){var d=new Date(Date.now()+4*3600e3);return {y:d.getUTCFullYear(),m:d.getUTCMonth()+1}}
+function sinceHtml(){
+  var ms=t('months'),now=nowYM(),o='<fieldset><legend>'+t('since')+'</legend><div class="since">'
+    +'<label class="sr" for="sm">'+t('month')+'</label><select id="sm"><option value="">'+t('month')+'</option>';
+  for(var i=0;i<12;i++)o+='<option value="'+(i<9?'0':'')+(i+1)+'">'+ms[i]+'</option>';
+  o+='</select><label class="sr" for="sy">'+t('year')+'</label><select id="sy"><option value="">'+t('year')+'</option>';
+  for(var y=now.y;y>=1990;y--)o+='<option value="'+y+'">'+y+'</option>';
+  return o+'</select></div></fieldset>';
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function rpc(fn,args){
+  if(!cfg||!cfg.url||!cfg.key)return Promise.reject(new Error('env'));
+  var h={'Content-Type':'application/json',apikey:cfg.key};
+  if(/^eyJ/.test(cfg.key))h.Authorization='Bearer '+cfg.key;
+  return fetch(cfg.url+'/rest/v1/rpc/'+fn,{method:'POST',headers:h,body:JSON.stringify(args)}).then(function(r){
+    return r.json().catch(function(){return null}).then(function(b){
+      if(!r.ok){var m=(b&&(b.message||b.error))||'network';throw new Error(m)}return b});
+  },function(){throw new Error('network')});
+}
+function errText(e){var m=(e&&e.message)||'network';var k='e_'+m;return D.en[k]?t(k):(m==='env'?t('e_env'):t('e_network'))}
+function day(iso){try{return new Intl.DateTimeFormat(lang==='ar'?'ar-AE-u-nu-latn':'en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Dubai'}).format(new Date(iso))}catch(e){return iso}}
+function render(){
+  document.documentElement.lang=lang;document.documentElement.dir=t('dir');
+  document.getElementById('lang').textContent=t('other');
+  document.getElementById('q').innerHTML=t('questions');
+  var h=document.getElementById('h'),app=document.getElementById('app'),v=state.view,d=state.data,out='';
+  h.textContent=wtok?t('wTitle'):t('title');
+  if(v==='loading'){out='<p>'+t('loading')+'</p>'}
+  else if(v==='message'){out='<p class="msg">'+esc(state.msg)+'</p>'}
+  else if(v==='form'){
+    out='<p>'+t('intro')+'</p><div class="card"><h2>'+t('asking')+'</h2><dl>'
+      +'<dt>'+t('rescuer')+'</dt><dd>'+esc(d.rescuer)+'</dd><dt>'+t('phone')+'</dt><dd dir="ltr">'+esc(d.phone)+'</dd>'
+      +'<dt>'+t('rescue')+'</dt><dd>'+esc(d.rescue)+'</dd><dt>'+t('area')+'</dt><dd>'+esc(d.area)+'</dd>'
+      +'<dt>'+t('vet')+'</dt><dd>'+esc(d.vet)+'</dd><dt>'+t('clinic')+'</dt><dd>'+esc(d.clinic)+'</dd></dl></div>'
+      +'<p>'+t('tick')+'</p>'
+      +['s1','s2','s3'].map(function(k){return '<label class="check"><input type="checkbox" id="'+k+'"><span>'+t(k)+'</span></label>'}).join('')
+      +'<label for="fn">'+t('fullName')+'</label><input id="fn" autocomplete="name">'
+      +'<label for="lic">'+t('licence')+'</label><input id="lic">'
+      +sinceHtml()
+      +'<label for="n">'+t('animals')+'</label><input id="n" inputmode="numeric">'
+      +'<label for="note">'+t('note')+'</label><textarea id="note" maxlength="1000"></textarea>'
+      +'<label class="check"><input type="checkbox" id="agree"><span>'+t('agree')+'</span></label>'
+      +'<label for="sig">'+t('sign')+'</label><input id="sig" autocomplete="off">'
+      +'<p class="err" id="err" role="alert">'+(state.err?esc(state.err):'')+'</p>'
+      +'<button type="button" id="go">'+t('confirm')+'</button>'
+      +'<p><button type="button" class="link" id="no">'+t('dontKnow')+'</button></p>'
+      +'<p class="hint">'+t('expires').replace('{d}',esc(day(d.expires_at)))+'</p><p class="hint">'+t('privacy')+'</p>';
+  }
+  else if(v==='decline'){
+    out='<h2>'+t('declineTitle')+'</h2><label for="dnote">'+t('declineNote')+'</label><textarea id="dnote" maxlength="1000"></textarea>'
+      +'<p class="err" id="err" role="alert">'+(state.err?esc(state.err):'')+'</p>'
+      +'<button type="button" id="dgo">'+t('decline')+'</button><p><button type="button" class="link" id="back">'+t('back')+'</button></p>';
+  }
+  else if(v==='withdraw'){
+    out='<p>'+t('wIntro')+'</p><label for="why">'+t('wReason')+'</label><textarea id="why" maxlength="500"></textarea>'
+      +'<p class="err" id="err" role="alert">'+(state.err?esc(state.err):'')+'</p><button type="button" class="danger" id="wgo">'+t('withdraw')+'</button>';
+  }
+  app.innerHTML=out;
+  bind();
+}
+function val(id){var e=document.getElementById(id);return e?e.value:''}
+function on(id,f){var e=document.getElementById(id);if(e)e.addEventListener('click',f)}
+function busy(id,b){var e=document.getElementById(id);if(e)e.disabled=b}
+function bind(){
+  on('go',function(){
+    var all=['s1','s2','s3','agree'].every(function(k){return document.getElementById(k).checked});
+    if(!all){state.err=t('e_confirmation_required');return keep()}
+    var n=ascii(val('n')).trim();
+    if(n&&!/^\d+$/.test(n)){state.err=t('e_invalid_number');return keep()}
+    var sm=val('sm'),sy=val('sy'),since=null,now=nowYM();
+    if(sm||sy){
+      if(!(sm&&sy)||(+sy*12+(+sm))>(now.y*12+now.m)){state.err=t('e_invalid_date');return keep()}
+      since=sy+'-'+sm;
+    }
+    busy('go',true);
+    rpc('vet_reference_submit',{t:tok,answer:'confirm',full_name:val('fn'),licence:ascii(val('lic')),since:since,animals:n?parseInt(n,10):null,note:val('note'),signature:val('sig'),agreed:true})
+      .then(function(){state.err=null;message('done_confirmed')},function(e){state.err=errText(e);busy('go',false);keep()});
+  });
+  on('no',function(){state.view='decline';state.err=null;render()});
+  on('back',function(){state.view='form';state.err=null;render()});
+  on('dgo',function(){busy('dgo',true);
+    rpc('vet_reference_submit',{t:tok,answer:'decline',note:val('dnote')})
+      .then(function(){state.err=null;message('done_declined')},function(e){state.err=errText(e);busy('dgo',false);keep()});
+  });
+  on('wgo',function(){busy('wgo',true);
+    rpc('vet_reference_withdraw',{w:wtok,reason:val('why')})
+      .then(function(){state.err=null;message('wDone')},function(e){state.err=errText(e);busy('wgo',false);keep()});
+  });
+}
+// Shows an error without wiping what the vet typed.
+function keep(){var e=document.getElementById('err');if(e)e.textContent=state.err||''}
+document.getElementById('lang').addEventListener('click',function(){
+  // Keep what was typed when switching language.
+  var saved={};['fn','lic','sm','sy','n','note','sig','dnote','why'].forEach(function(k){saved[k]=val(k)});
+  var ticks={};['s1','s2','s3','agree'].forEach(function(k){var e=document.getElementById(k);ticks[k]=e&&e.checked});
+  lang=lang==='ar'?'en':'ar';try{localStorage.setItem('dl-lang',lang)}catch(e){}
+  if(state.view==='message'&&state.msgKey)state.msg=t(state.msgKey);
+  render();
+  Object.keys(saved).forEach(function(k){var e=document.getElementById(k);if(e)e.value=saved[k]});
+  Object.keys(ticks).forEach(function(k){var e=document.getElementById(k);if(e)e.checked=ticks[k]});
+});
+function message(k){state.view='message';state.msgKey=k;state.msg=t(k);render()}
+if(wtok){state.view='withdraw';render()}
+else if(!tok){message('e_invalid_link')}
+else{render();rpc('vet_reference_view',{t:tok}).then(function(d){
+  if(d&&d.status==='pending'){state.view='form';state.data=d;render()}
+  else message('st_'+((d&&d.status)||'expired'));
+},function(e){var m=(e&&e.message)||'network';message(D.en['e_'+m]?'e_'+m:(m==='env'?'e_env':'e_network'))})}
+})();
+</script> <footer><div class="wrap row"><span>© 2026 Doorlight FZC LLC · A licensed UAE company</span><nav aria-label="Legal"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/rescue-terms">Rescue Partner Terms</a><a href="/delete-account">Delete your account</a><a href="mailto:hello@doorlightpets.com">hello@doorlightpets.com</a></nav></div></footer> </body> </html>

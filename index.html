@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Doorlight · Adopt from verified rescues in the UAE</title>
+<meta name="description" content="Doorlight is a free app to adopt cats and dogs from verified rescues across the UAE. Coming soon.">
+<meta property="og:title" content="Doorlight: We’ll leave the light on.">
+<meta property="og:description" content="A free app to adopt cats and dogs from verified rescues across the UAE. Coming soon.">
+<meta name="theme-color" content="#13213C">
+<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>@font-face{font-family:'Alexandria';font-style:normal;font-weight:400;font-display:swap;src:url(/alexandria-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:600;font-display:swap;src:url(/alexandria-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:700;font-display:swap;src:url(/alexandria-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:400;font-display:swap;src:url(/alexandria-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:600;font-display:swap;src:url(/alexandria-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:700;font-display:swap;src:url(/alexandria-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{--night:#13213C;--amber:#FFB547;--warm:#FFF6E6;--dusk:#A9BCE3;
+  --bg:#FFF6E6;--surface:#FFFFFF;--ink:#13213C;--ink2:#4D5873;--line:#E6D9C2;--arch:#13213C;--link:#13213C;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A30;--surface:#1B2B4A;--ink:#FFF6E6;--ink2:#A9BCE3;--line:#2C3F66;--arch:#FFF6E6;--link:#FFB547;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1A30;--surface:#1B2B4A;--ink:#FFF6E6;--ink2:#A9BCE3;--line:#2C3F66;--arch:#FFF6E6;--link:#FFB547;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Alexandria,"Segoe UI",Tahoma,system-ui,sans-serif}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.lockup{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-weight:600;font-size:22px;letter-spacing:-.02em}
+.lockup svg{width:38px;height:38px}
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--ink2);font-size:15px}
+footer .row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer a{color:var(--ink2)}
+
+.top{position:absolute;inset:0 0 auto;z-index:2}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+.top .lockup{color:#FFF6E6}
+.top .lockup svg path:nth-child(2){stroke:#FFF6E6!important}
+.langbtn{font:inherit;font-size:15px;color:#FFF6E6;background:transparent;border:1px solid rgba(255,246,230,.4);border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
+.hero{position:relative;background:#13213C;color:#FFF6E6;overflow:hidden;min-height:92vh;display:flex;align-items:center}
+.hero::before{content:"";position:absolute;inset:auto -20% -40% -20%;height:90%;background:radial-gradient(ellipse at 50% 100%,rgba(255,181,71,.45),rgba(255,181,71,.12) 40%,transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:110px;padding-bottom:80px}
+.eyebrow{display:inline-block;color:#A9BCE3;font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 18px}
+[dir="rtl"] .eyebrow{letter-spacing:0}
+.hero h1{font-size:clamp(40px,7vw,76px);line-height:1.05;letter-spacing:-.03em;font-weight:600;margin:0 0 20px;max-width:12ch}
+[dir="rtl"] .hero h1{letter-spacing:0;line-height:1.3}
+.hero .lead{font-size:clamp(18px,2.2vw,21px);color:#E4EAF6;max-width:34ch;margin:0 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:14px;font-weight:600;font-size:16px;line-height:1.3;text-align:center;text-decoration:none}
+.btn-amber{background:#FFB547;color:#13213C}
+.btn-ghost{border:1px solid rgba(255,246,230,.45);color:#FFF6E6}
+.door{justify-self:center;width:min(380px,80%);filter:drop-shadow(0 30px 60px rgba(255,181,71,.35))}
+.door svg{width:100%;height:auto;display:block}
+.door svg path:nth-child(2){stroke:#FFF6E6!important}
+section{padding:88px 0}
+.promise{text-align:center}
+.promise h2{font-size:clamp(28px,4vw,44px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin:0 auto 16px;max-width:18ch}
+[dir="rtl"] .promise h2{letter-spacing:0;line-height:1.4}
+.promise p{color:var(--ink2);max-width:52ch;margin:0 auto}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding-top:0}
+.vm div{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px}
+.kicker{display:block;color:var(--ink2);font-size:14px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+[dir="rtl"] .kicker{letter-spacing:0}
+.vm p{font-size:22px;line-height:1.45;margin:0;font-weight:600;letter-spacing:-.01em}
+h2.sec{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.02em;font-weight:600;margin:0 0 28px}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.values div{border-top:3px solid #FFB547;padding-top:16px}
+.values h3{font-size:18px;margin:0 0 8px;font-weight:600}
+.values p{margin:0;color:var(--ink2);font-size:15.5px}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.steps li{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#13213C;color:#FFB547;font-weight:700;margin-bottom:14px}
+.steps h3{margin:0 0 6px;font-size:19px;font-weight:600}
+.steps p{margin:0;color:var(--ink2)}
+.partners{background:#13213C;color:#FFF6E6;border-radius:32px;padding:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.partners .kicker{color:#A9BCE3}
+.partners h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 12px;font-weight:600;letter-spacing:-.02em}
+.partners p{color:#E4EAF6;margin:0 0 24px}
+.partners .guide{margin:16px 0 0;font-size:15px}
+.partners .guide a{color:#FFF6E6;text-decoration:underline;text-underline-offset:3px}
+.partners ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.partners li{display:flex;gap:12px;align-items:flex-start}
+.partners li::before{content:"";flex:none;width:14px;height:18px;margin-top:5px;border-radius:7px 7px 2px 2px;background:#FFB547}
+.contact{text-align:center}
+.contact h2{font-size:28px;margin:0 0 8px;font-weight:600}
+.contact p{color:var(--ink2);margin:0 0 6px}
+.contact a{font-weight:600}
+@media (max-width:860px){
+ .hero .wrap{grid-template-columns:1fr;padding-top:96px}
+ .door{width:min(240px,62%);order:-1}
+ .vm,.partners{grid-template-columns:1fr}
+ .values{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr}
+ .partners{padding:32px 24px;border-radius:24px}
+ section{padding:64px 0}
+}
+@media (max-width:520px){.values{grid-template-columns:1fr}.ctas .btn{width:100%}.vm p{font-size:19px}}
+</style>
+</head>
+<body>
+<a class="visually-hidden" href="#main"><span data-i18n="skip">Skip to content</span></a>
+<header class="top"><div class="wrap">
+  <a class="lockup" href="/" aria-label="Doorlight"><svg class="" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M24 86 V42 A26 26 0 0 1 76 42 V86 Z" fill="#FFB547"/><path d="M17 86 V42 A33 33 0 0 1 83 42 V86" fill="none" style="stroke:#FFF6E6" stroke-width="5" stroke-linecap="round"/><path d="M41 86 C41 74 44 66 50 66 C56 66 59 74 59 86 Z" fill="#13213C"/><circle cx="50" cy="60" r="7" fill="#13213C"/><path d="M43.5 57 L44.5 49 L49 54 Z" fill="#13213C"/><path d="M56.5 57 L55.5 49 L51 54 Z" fill="#13213C"/><path d="M58 84 C66 85 69 78 65 73" fill="none" stroke="#13213C" stroke-width="3" stroke-linecap="round"/></svg><span data-brand>doorlight</span></a>
+  <button class="langbtn" id="lang" type="button" lang="ar">العربية</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow"><span data-i18n="soon">Coming soon to the UAE</span></p>
+    <h1><span data-i18n="tagline">We’ll leave the light on.</span></h1>
+    <p class="lead"><span data-i18n="lead">A free app to adopt cats and dogs from verified rescues across the UAE.</span></p>
+    <div class="ctas">
+      <a class="btn btn-amber" data-mail href="mailto:hello@doorlightpets.com?subject=Doorlight%3A%20register%20interest&body=Rescue%20name%3A%0AEmirate%3A%0AInstagram%20or%20website%3A%0AHow%20your%20rescue%20is%20recognised%20%28government%20shelter%2C%20licensed%20organisation%2C%20or%20independent%20rescuer%20whose%20vet%20can%20vouch%20for%20you%29%3A%0A"><span data-i18n="ctaRescue">Rescues and shelters: register your interest</span></a>
+      <a class="btn btn-ghost" href="https://instagram.com/doorlightpets"><span data-i18n="ctaFollow">Follow us on Instagram</span></a>
+    </div>
+  </div>
+  <div class="door"><svg class="" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M24 86 V42 A26 26 0 0 1 76 42 V86 Z" fill="#FFB547"/><path d="M17 86 V42 A33 33 0 0 1 83 42 V86" fill="none" style="stroke:#FFF6E6" stroke-width="5" stroke-linecap="round"/><path d="M41 86 C41 74 44 66 50 66 C56 66 59 74 59 86 Z" fill="#13213C"/><circle cx="50" cy="60" r="7" fill="#13213C"/><path d="M43.5 57 L44.5 49 L49 54 Z" fill="#13213C"/><path d="M56.5 57 L55.5 49 L51 54 Z" fill="#13213C"/><path d="M58 84 C66 85 69 78 65 73" fill="none" stroke="#13213C" stroke-width="3" stroke-linecap="round"/></svg></div>
+</div></section>
+
+<section class="promise"><div class="wrap">
+  <h2><span data-i18n="promiseH">Every animal comes from a verified rescue.</span></h2>
+  <p><span data-i18n="promiseP">No breeders. No sellers. No anonymous posts. Just rescues and shelters we’ve checked, and animals waiting for a home.</span></p>
+</div></section>
+
+<section class="vm-sec" style="padding-top:0"><div class="wrap vm">
+  <div><span class="kicker"><span data-i18n="visionK">Our vision</span></span><p><span data-i18n="vision">A loving home for every rescued cat and dog in the UAE.</span></p></div>
+  <div><span class="kicker"><span data-i18n="missionK">Our mission</span></span><p><span data-i18n="mission">To connect adopters with verified rescues in one free, trusted app, with honest listings, careful matches, and no animal ever sold.</span></p></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="sec"><span data-i18n="valuesH">What we promise</span></h2>
+  <div class="values">
+    <div><h3><span data-i18n="v1h">Verified rescues only</span></h3><p><span data-i18n="v1p">Government shelters, licensed organisations, and independent rescuers verified by their vet, each checked by our team and signed up to our code of conduct.</span></p></div>
+    <div><h3><span data-i18n="v2h">Adoption, never sales</span></h3><p><span data-i18n="v2p">No prices and no listings for sale. Selling animals without a licence is illegal in the UAE, and it has no place here.</span></p></div>
+    <div><h3><span data-i18n="v3h">Honest listings</span></h3><p><span data-i18n="v3p">Every rescue confirms each animal’s vaccinations, microchip, and neutering before it goes live.</span></p></div>
+    <div><h3><span data-i18n="v4h">Free for adopters and rescues</span></h3><p><span data-i18n="v4p">Browsing, applying, and listing cost nothing.</span></p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2 class="sec"><span data-i18n="howH">How it will work</span></h2>
+  <ol class="steps">
+    <li><h3><span data-i18n="s1h">Browse</span></h3><p><span data-i18n="s1p">See cats and dogs from verified rescues near you.</span></p></li>
+    <li><h3><span data-i18n="s2h">Apply once</span></h3><p><span data-i18n="s2p">Fill in your home profile one time and use it for every application.</span></p></li>
+    <li><h3><span data-i18n="s3h">Meet and bring them home</span></h3><p><span data-i18n="s3p">Chat with the rescue, book a meet-and-greet, and welcome your new companion.</span></p></li>
+  </ol>
+</div></section>
+
+<section id="rescues" style="padding-top:0"><div class="wrap"><div class="partners">
+  <div>
+    <span class="kicker"><span data-i18n="partnersK">For rescues and shelters</span></span>
+    <h2><span data-i18n="partnersH">List your animals on Doorlight</span></h2>
+    <p><span data-i18n="partnersP">The app is not live yet. If you run a government shelter or a licensed rescue organisation in the UAE, or you rescue animals yourself and your vet can vouch for you, register your interest by email and we’ll be in touch before launch.</span></p>
+    <a class="btn btn-amber" data-mail href="mailto:hello@doorlightpets.com?subject=Doorlight%3A%20register%20interest&body=Rescue%20name%3A%0AEmirate%3A%0AInstagram%20or%20website%3A%0AHow%20your%20rescue%20is%20recognised%20%28government%20shelter%2C%20licensed%20organisation%2C%20or%20independent%20rescuer%20whose%20vet%20can%20vouch%20for%20you%29%3A%0A"><span data-i18n="apply">Register your interest</span></a>
+    <p class="guide"><a href="/rescue-partner-guide.pdf"><span data-i18n="guide">Read the Rescue Partner Guide (PDF)</span></a></p>
+    <p class="guide"><a href="/help/rescues/"><span data-i18n="helpRescues">Help for rescues and shelters</span></a></p>
+  </div>
+  <ul>
+    <li><span data-i18n="b1">Free listings</span></li><li><span data-i18n="b2">Add many animals at once from a spreadsheet, with a step-by-step guide in the app</span></li><li><span data-i18n="b3">You review every listing, and screening stays yours</span></li><li><span data-i18n="b4">Early access to the beta</span></li><li><span data-i18n="b5">A say in what we build</span></li>
+  </ul>
+</div></div></section>
+
+<section class="contact" style="padding-top:0"><div class="wrap">
+  <h2><span data-i18n="contactH">Questions?</span></h2>
+  <p><span data-i18n="contactP">Email us at</span> <a href="mailto:hello@doorlightpets.com" dir="ltr">hello@doorlightpets.com</a></p>
+  <p><span data-i18n="follow">Follow along:</span> <a href="https://instagram.com/doorlightpets" dir="ltr">Instagram</a> · <a href="https://facebook.com/doorlightpets" dir="ltr">Facebook</a></p>
+</div></section>
+</main>
+<footer><div class="wrap row">
+  <span><span data-i18n="rights">© 2026 Doorlight FZC LLC · A licensed UAE company</span></span>
+  <nav aria-label="Legal"><a href="/help/"><span data-i18n="help">Help</span></a><a href="/privacy"><span data-i18n="privacy">Privacy Policy</span></a><a href="/terms"><span data-i18n="terms">Terms of Use</span></a><a href="/delete-account"><span data-i18n="delete">Delete your account</span></a></nav>
+</div></footer>
+<script>
+(function(){
+  var MAIL={"en": "mailto:hello@doorlightpets.com?subject=Doorlight%3A%20register%20interest&body=Rescue%20name%3A%0AEmirate%3A%0AInstagram%20or%20website%3A%0AHow%20your%20rescue%20is%20recognised%20%28government%20shelter%2C%20licensed%20organisation%2C%20or%20independent%20rescuer%20whose%20vet%20can%20vouch%20for%20you%29%3A%0A", "ar": "mailto:hello@doorlightpets.com?subject=%D8%AF%D9%88%D8%B1%D9%84%D8%A7%D9%8A%D8%AA%3A%20%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D8%A7%D9%87%D8%AA%D9%85%D8%A7%D9%85&body=%D8%A7%D8%B3%D9%85%20%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D9%82%D8%A7%D8%B0%3A%0A%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A9%3A%0A%D8%AD%D8%B3%D8%A7%D8%A8%20%D8%A5%D9%86%D8%B3%D8%AA%D8%BA%D8%B1%D8%A7%D9%85%20%D8%A3%D9%88%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%3A%0A%D9%86%D9%88%D8%B9%20%D8%AC%D9%87%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D9%82%D8%A7%D8%B0%20%28%D9%85%D9%84%D8%AC%D8%A3%20%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%8C%20%D8%A3%D9%88%20%D8%AC%D9%87%D8%A9%20%D9%85%D8%B1%D8%AE%D9%91%D8%B5%D8%A9%D8%8C%20%D8%A3%D9%88%20%D9%85%D9%86%D9%82%D8%B0%20%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D8%A7%D8%AA%20%D9%85%D8%B3%D8%AA%D9%82%D9%84%20%D9%8A%D8%B2%D9%83%D9%91%D9%8A%D9%87%20%D8%B7%D8%A8%D9%8A%D8%A8%D9%87%20%D8%A7%D9%84%D8%A8%D9%8A%D8%B7%D8%B1%D9%8A%29%3A%0A"};
+  var D={en:{"skip": "Skip to content", "lang": "العربية", "soon": "Coming soon to the UAE", "tagline": "We’ll leave the light on.", "lead": "A free app to adopt cats and dogs from verified rescues across the UAE.", "ctaRescue": "Rescues and shelters: register your interest", "ctaFollow": "Follow us on Instagram", "promiseH": "Every animal comes from a verified rescue.", "promiseP": "No breeders. No sellers. No anonymous posts. Just rescues and shelters we’ve checked, and animals waiting for a home.", "visionK": "Our vision", "vision": "A loving home for every rescued cat and dog in the UAE.", "missionK": "Our mission", "mission": "To connect adopters with verified rescues in one free, trusted app, with honest listings, careful matches, and no animal ever sold.", "valuesH": "What we promise", "v1h": "Verified rescues only", "v1p": "Government shelters, licensed organisations, and independent rescuers verified by their vet, each checked by our team and signed up to our code of conduct.", "v2h": "Adoption, never sales", "v2p": "No prices and no listings for sale. Selling animals without a licence is illegal in the UAE, and it has no place here.", "v3h": "Honest listings", "v3p": "Every rescue confirms each animal’s vaccinations, microchip, and neutering before it goes live.", "v4h": "Free for adopters and rescues", "v4p": "Browsing, applying, and listing cost nothing.", "howH": "How it will work", "s1h": "Browse", "s1p": "See cats and dogs from verified rescues near you.", "s2h": "Apply once", "s2p": "Fill in your home profile one time and use it for every application.", "s3h": "Meet and bring them home", "s3p": "Chat with the rescue, book a meet-and-greet, and welcome your new companion.", "partnersK": "For rescues and shelters", "partnersH": "List your animals on Doorlight", "partnersP": "The app is not live yet. If you run a government shelter or a licensed rescue organisation in the UAE, or you rescue animals yourself and your vet can vouch for you, register your interest by email and we’ll be in touch before launch.", "b1": "Free listings", "b2": "Add many animals at once from a spreadsheet, with a step-by-step guide in the app", "b3": "You review every listing, and screening stays yours", "b4": "Early access to the beta", "b5": "A say in what we build", "apply": "Register your interest", "contactH": "Questions?", "contactP": "Email us at", "follow": "Follow along:", "privacy": "Privacy Policy", "terms": "Terms of Use", "delete": "Delete your account", "rights": "© 2026 Doorlight FZC LLC · A licensed UAE company", "guide": "Read the Rescue Partner Guide (PDF)", "help": "Help", "helpRescues": "Help for rescues and shelters"},ar:{"skip": "انتقل إلى المحتوى", "lang": "English", "soon": "قريباً في دولة الإمارات", "tagline": "سنترك النور مُضاءً لك", "lead": "تطبيق مجاني لتبنّي القطط والكلاب من جهات إنقاذ موثّقة في دولة الإمارات.", "ctaRescue": "جهات الإنقاذ والملاجئ: سجّلوا اهتمامكم", "ctaFollow": "تابعونا على إنستغرام", "promiseH": "كل حيوان يأتي من جهة إنقاذ موثّقة.", "promiseP": "لا مربّين، ولا بائعين، ولا منشورات مجهولة. فقط جهات إنقاذ وملاجئ تحقّقنا منها، وحيوانات تنتظر بيتاً.", "visionK": "رؤيتنا", "vision": "بيت محبّ لكل قطة وكلب تم إنقاذهما في دولة الإمارات.", "missionK": "رسالتنا", "mission": "أن نربط المتبنّين بجهات الإنقاذ الموثّقة في تطبيق واحد مجاني وموثوق، بإعلانات صادقة وتوافق مدروس، ودون أن يُباع أي حيوان أبداً.", "valuesH": "وعودنا", "v1h": "جهات إنقاذ موثّقة فقط", "v1p": "ملاجئ حكومية، وجهات مرخّصة، ومنقذون مستقلون موثّقون من أطبائهم البيطريين. يتحقّق فريقنا من كلٍّ منهم، ويلتزم الجميع بميثاق السلوك.", "v2h": "للتبنّي فقط، لا للبيع", "v2p": "لا أسعار ولا إعلانات بيع. بيع الحيوانات دون ترخيص مخالف للقانون في دولة الإمارات، ولا مكان له هنا.", "v3h": "إعلانات صادقة", "v3p": "تؤكّد كل جهة إنقاذ حالة التطعيم والشريحة والتعقيم لكل حيوان قبل نشر إعلانه.", "v4h": "مجاني للمتبنّين وجهات الإنقاذ", "v4p": "التصفّح وتقديم الطلبات ونشر الإعلانات بلا أي تكلفة.", "howH": "كيف سيعمل", "s1h": "تصفّح", "s1p": "شاهد قططاً وكلاباً من جهات إنقاذ موثّقة بالقرب منك.", "s2h": "قدّم مرة واحدة", "s2p": "املأ ملف منزلك مرة واحدة واستخدمه في كل طلب.", "s3h": "تعارَف وخذه إلى البيت", "s3p": "تحدّث مع جهة الإنقاذ، واحجز موعد تعارف، ورحّب برفيقك الجديد.", "partnersK": "لجهات الإنقاذ والملاجئ", "partnersH": "اعرضوا حيواناتكم في دورلايت", "partnersP": "التطبيق غير متاح بعد. إن كنتم تديرون ملجأً حكومياً أو جهة إنقاذ مرخّصة في دولة الإمارات، أو تنقذون الحيوانات بأنفسكم ويستطيع طبيبكم البيطري أن يزكّيكم، فسجّلوا اهتمامكم بالبريد الإلكتروني وسنتواصل معكم قبل الإطلاق.", "b1": "إعلانات مجانية", "b2": "أضيفوا حيواناتكم دفعةً واحدةً من جدول بيانات، مع دليلٍ يرشدكم خطوةً بخطوة في التطبيق", "b3": "تراجعون كلَّ إعلان بأنفسكم، ويبقى تقييم المتبنّين قراركم وحدكم", "b4": "وصول مبكر إلى النسخة التجريبية", "b5": "رأي في ما نبنيه", "apply": "سجّلوا اهتمامكم", "contactH": "لديك سؤال؟", "contactP": "راسلنا على", "follow": "تابعونا:", "privacy": "سياسة الخصوصية", "terms": "شروط الاستخدام", "delete": "حذف حسابك", "rights": "© 2026 دورلايت ش.م.ح/ذ.م.م · شركة مرخّصة في دولة الإمارات", "guide": "اطّلعوا على دليل شركاء الإنقاذ (ملف PDF بالإنجليزية)", "help": "المساعدة", "helpRescues": "المساعدة لجهات الإنقاذ والملاجئ"}};
+  function set(l){
+    var d=D[l];document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+    document.querySelectorAll('[data-i18n]').forEach(function(el){el.textContent=d[el.getAttribute('data-i18n')];});
+    document.querySelectorAll('[data-mail]').forEach(function(a){a.href=MAIL[l];});
+    var b=document.getElementById('lang');b.textContent=d.lang;b.lang=l==='ar'?'en':'ar';
+    var br=document.querySelector('[data-brand]');br.textContent=l==='ar'?'دورلايت':'doorlight';
+    try{localStorage.setItem('doorlight-lang',l);}catch(e){}
+  }
+  var saved=null;try{saved=localStorage.getItem('doorlight-lang');}catch(e){}
+  var start=saved||((navigator.language||'').toLowerCase().indexOf('ar')===0?'ar':'en');
+  if(start==='ar')set('ar');
+  document.getElementById('lang').addEventListener('click',function(){set(document.documentElement.lang==='ar'?'en':'ar');});
+})();
+</script>
+</body>
+</html>

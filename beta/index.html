@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Doorlight beta for rescues</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#13213C">
+<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>@font-face{font-family:'Alexandria';font-style:normal;font-weight:400;font-display:swap;src:url(/alexandria-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:600;font-display:swap;src:url(/alexandria-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:700;font-display:swap;src:url(/alexandria-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:400;font-display:swap;src:url(/alexandria-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:600;font-display:swap;src:url(/alexandria-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Alexandria';font-style:normal;font-weight:700;font-display:swap;src:url(/alexandria-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{--night:#13213C;--amber:#FFB547;--warm:#FFF6E6;--dusk:#A9BCE3;
+  --bg:#FFF6E6;--surface:#FFFFFF;--ink:#13213C;--ink2:#4D5873;--line:#E6D9C2;--arch:#13213C;--link:#13213C;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A30;--surface:#1B2B4A;--ink:#FFF6E6;--ink2:#A9BCE3;--line:#2C3F66;--arch:#FFF6E6;--link:#FFB547;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1A30;--surface:#1B2B4A;--ink:#FFF6E6;--ink2:#A9BCE3;--line:#2C3F66;--arch:#FFF6E6;--link:#FFB547;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Alexandria,"Segoe UI",Tahoma,system-ui,sans-serif}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.lockup{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-weight:600;font-size:22px;letter-spacing:-.02em}
+.lockup svg{width:38px;height:38px}
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--ink2);font-size:15px}
+footer .row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer a{color:var(--ink2)}
+
+.bar{border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+.bar a.home{font-size:15px;color:var(--ink2)}
+main.doc{padding:48px 0 64px}
+main.doc .wrap{max-width:760px}
+.doc h1{font-size:clamp(32px,5vw,44px);letter-spacing:-.02em;line-height:1.15;margin:0 0 8px;font-weight:600}
+.doc .meta{color:var(--ink2);margin:0 0 32px}
+.doc h2{font-size:22px;margin:40px 0 10px;font-weight:600}
+.doc p,.doc li{color:var(--ink)}
+.doc ul{padding-inline-start:22px}
+.doc li{margin:6px 0}
+.doc table{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:15.5px}
+.doc th,.doc td{text-align:start;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.doc th{font-weight:600;background:var(--surface)}
+.tablewrap{overflow-x:auto}
+.todo{background:#FFEBC7;color:#13213C;border-radius:6px;padding:1px 6px}
+.form label{display:block;font-weight:600;margin:20px 0 6px}
+.form input{width:100%;min-height:52px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit}
+.form button{width:100%;min-height:52px;margin-top:14px;border:0;border-radius:14px;background:#13213C;color:#FFF6E6;font:600 16px Alexandria,system-ui,sans-serif;cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .form button{background:#FFB547;color:#13213C}}
+.form button.danger{background:#B42318;color:#fff}
+.msg{margin-top:16px;font-weight:600}
+[hidden]{display:none!important}
+
+.steps{list-style:none;padding:0;margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+.card h2{margin:0 0 8px;font-size:20px}
+.card ol{margin:8px 0 0;padding-inline-start:22px}
+.btn{display:inline-block;margin-top:12px;padding:12px 18px;border-radius:14px;background:#13213C;color:#FFF6E6;text-decoration:none;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{background:#FFB547;color:#13213C}}
+.ar{direction:rtl;text-align:right;margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+.small{font-size:15px;color:var(--ink2)}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="lockup" href="/" aria-label="Doorlight home"><svg class="" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><path d="M24 86 V42 A26 26 0 0 1 76 42 V86 Z" fill="#FFB547"/><path d="M17 86 V42 A33 33 0 0 1 83 42 V86" fill="none" style="stroke:var(--arch)" stroke-width="5" stroke-linecap="round"/><path d="M41 86 C41 74 44 66 50 66 C56 66 59 74 59 86 Z" fill="#13213C"/><circle cx="50" cy="60" r="7" fill="#13213C"/><path d="M43.5 57 L44.5 49 L49 54 Z" fill="#13213C"/><path d="M56.5 57 L55.5 49 L51 54 Z" fill="#13213C"/><path d="M58 84 C66 85 69 78 65 73" fill="none" stroke="#13213C" stroke-width="3" stroke-linecap="round"/></svg><span>doorlight</span></a><a class="home" href="/">Home</a></div></header>
+<main class="doc" id="main"><div class="wrap">
+
+<h1>Doorlight beta for rescues</h1>
+<p class="meta">This beta is for animal rescues and shelters in the UAE, and for independent rescuers, to add their animals before Doorlight opens to adopters.</p>
+
+<section class="card"><h2>iPhone</h2>
+<ol><li>Install Apple’s <strong>TestFlight</strong> app from the App Store.</li>
+<li>Open this link on your iPhone and tap <strong>Accept</strong>, then <strong>Install</strong>.</li></ol>
+<a class="btn" href="https://testflight.apple.com/join/a5AxfKbM">Join the Doorlight beta</a></section>
+
+<section class="card"><h2>Android</h2>
+<ol><li>Download the Doorlight app (APK file, about 58 MB).</li>
+<li>Open the file and allow your phone to install it. Android may ask you to allow installs from your browser: this is expected for apps from outside Google Play.</li></ol>
+<a class="btn" href="/beta/doorlight-android.apk" download>Download for Android</a></section>
+
+<section class="card"><h2>Laptop or computer</h2>
+<p>Use Doorlight in your browser at <a href="https://doorlight.expo.app">doorlight.expo.app</a>. It is the easiest way to add many animals at once from a spreadsheet.</p></section>
+
+<h2>Then</h2>
+<p>Sign in with your email, then choose <strong>Profile</strong> › <strong>Register a rescue or shelter</strong>. Our team reviews each registration before its listings go live.</p>
+<p class="small">Guides for rescues: <a href="/help/rescues/">doorlightpets.com/help</a>. Questions or problems: <a href="mailto:hello@doorlightpets.com">hello@doorlightpets.com</a>.</p>
+
+<section class="ar" lang="ar" dir="rtl">
+<h1>النسخة التجريبية من دورلايت لجهات الإنقاذ</h1>
+<p class="meta">هذه النسخة التجريبية مخصّصة لجهات الإنقاذ والملاجئ في دولة الإمارات، وللمنقذين المستقلين، لإضافة حيواناتهم قبل أن يفتح دورلايت أبوابه للراغبين في التبنّي.</p>
+
+<section class="card"><h2>iPhone</h2>
+<ol><li>ثبّتوا تطبيق <strong>TestFlight</strong> من Apple عبر App Store.</li>
+<li>افتحوا هذا الرابط على هاتفكم، ثم اقبلوا الدعوة وثبّتوا التطبيق.</li></ol>
+<a class="btn" href="https://testflight.apple.com/join/a5AxfKbM">الانضمام إلى النسخة التجريبية</a></section>
+
+<section class="card"><h2>Android</h2>
+<ol><li>نزّلوا تطبيق دورلايت (ملف APK، نحو 58 ميغابايت).</li>
+<li>افتحوا الملف واسمحوا لهاتفكم بتثبيته. قد يطلب Android السماح بالتثبيت من المتصفح، وهذا متوقّع للتطبيقات من خارج Google Play.</li></ol>
+<a class="btn" href="/beta/doorlight-android.apk" download>التنزيل على Android</a></section>
+
+<section class="card"><h2>الحاسوب</h2>
+<p>استخدموا دورلايت في المتصفح عبر <a href="https://doorlight.expo.app">doorlight.expo.app</a>، وهو الأسهل لإضافة عدد كبير من الحيوانات دفعة واحدة من جدول بيانات.</p></section>
+
+<h2>بعد ذلك</h2>
+<p>سجّلوا الدخول ببريدكم الإلكتروني، ثم اختاروا "حسابي" ثم "تسجيل جهة إنقاذ أو ملجأ". يراجع فريقنا كل تسجيل قبل نشر إعلاناته.</p>
+<p class="small">أدلة جهات الإنقاذ: <a href="/help/rescues/">doorlightpets.com/help</a>. للاستفسار أو الإبلاغ عن أي مشكلة: <a href="mailto:hello@doorlightpets.com">hello@doorlightpets.com</a>.</p>
+</section>
+
+</div></main>
+<footer><div class="wrap row"><span>© 2026 Doorlight FZC LLC · A licensed UAE company</span><nav aria-label="Legal"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="/rescue-terms">Rescue Partner Terms</a><a href="/delete-account">Delete your account</a><a href="mailto:hello@doorlightpets.com">hello@doorlightpets.com</a></nav></div></footer>
+</body>
+</html>

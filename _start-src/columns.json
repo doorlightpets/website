@@ -1,0 +1,144 @@
+[
+ {
+  "key": "name",
+  "header": "name",
+  "required": true,
+  "what": "The animal’s name, as adopters will see it. Up to 40 characters.",
+  "example": "Luna"
+ },
+ {
+  "key": "species",
+  "header": "species (cat or dog)",
+  "required": true,
+  "what": "Whether it is a cat or a dog.",
+  "allowed": "cat, dog",
+  "example": "cat"
+ },
+ {
+  "key": "sex",
+  "header": "sex (male or female)",
+  "required": true,
+  "what": "Male or female.",
+  "allowed": "male, female",
+  "example": "female"
+ },
+ {
+  "key": "age",
+  "header": "age (months, or for example 2 years)",
+  "required": true,
+  "what": "Age in months, or in years with the word “years”. Your best estimate is fine for a rescued animal.",
+  "allowed": "1 to 360 months, for example 8, 18 months, 2 years",
+  "example": "18 months"
+ },
+ {
+  "key": "size",
+  "header": "size (small, medium or large)",
+  "required": true,
+  "what": "Size as an adult, or now for an adult animal.",
+  "allowed": "small, medium, large",
+  "example": "small"
+ },
+ {
+  "key": "breed",
+  "header": "breed (from the app’s list, or mixed)",
+  "required": false,
+  "what": "A breed from the app’s list (shown below), or “mixed”. Leave it empty if you do not know.",
+  "example": "Domestic Shorthair"
+ },
+ {
+  "key": "about",
+  "header": "about (20 to 2000 characters)",
+  "required": true,
+  "what": "Personality, routine and needs: what an adopter should know. No prices, fees or donation requests.",
+  "allowed": "20 to 2,000 characters",
+  "example": "Calm, affectionate cat who loves a sunny windowsill and a quiet home."
+ },
+ {
+  "key": "vaccinated",
+  "header": "vaccinated (yes or no)",
+  "required": true,
+  "what": "From the animal’s records. Never guess: if you are not sure, leave the animal out for now.",
+  "allowed": "yes, no",
+  "example": "yes"
+ },
+ {
+  "key": "microchipped",
+  "header": "microchipped (yes or no)",
+  "required": true,
+  "what": "From the animal’s records.",
+  "allowed": "yes, no",
+  "example": "yes"
+ },
+ {
+  "key": "neutered",
+  "header": "neutered (yes or no)",
+  "required": true,
+  "what": "Spayed or neutered, from the records.",
+  "allowed": "yes, no",
+  "example": "yes"
+ },
+ {
+  "key": "good_with_children",
+  "header": "good with children (yes, no or not sure)",
+  "required": false,
+  "what": "Leave it empty or write “not sure” if you have not seen it.",
+  "allowed": "yes, no, not sure",
+  "example": "not sure"
+ },
+ {
+  "key": "good_with_cats",
+  "header": "good with cats (yes, no or not sure)",
+  "required": false,
+  "what": "As above.",
+  "allowed": "yes, no, not sure",
+  "example": "yes"
+ },
+ {
+  "key": "good_with_dogs",
+  "header": "good with dogs (yes, no or not sure)",
+  "required": false,
+  "what": "As above.",
+  "allowed": "yes, no, not sure",
+  "example": "not sure"
+ },
+ {
+  "key": "house_trained",
+  "header": "house-trained (yes, no or not sure)",
+  "required": false,
+  "what": "Litter-trained for a cat, toilet-trained for a dog.",
+  "allowed": "yes, no, not sure",
+  "example": "yes"
+ },
+ {
+  "key": "special_needs",
+  "header": "special needs (yes, no or not sure)",
+  "required": false,
+  "what": "Any ongoing condition or care. Say what it is in “about”.",
+  "allowed": "yes, no, not sure",
+  "example": "no"
+ },
+ {
+  "key": "energy",
+  "header": "energy (low, medium or high)",
+  "required": false,
+  "what": "How active the animal is.",
+  "allowed": "low, medium, high",
+  "example": "low"
+ },
+ {
+  "key": "coat",
+  "header": "coat (short, medium, long or hairless)",
+  "required": false,
+  "what": "Coat length.",
+  "allowed": "short, medium, long, hairless",
+  "example": "short"
+ },
+ {
+  "key": "tags",
+  "header": "temperament (up to 5, separated by ;)",
+  "required": false,
+  "what": "Up to 5 of the app’s temperament words, separated by a semicolon.",
+  "allowed": "Gentle; Playful; Calm; Shy at first; Affectionate; Independent; Good on a lead; Loves walks; Lap cat; Chatty",
+  "example": "Calm; Lap cat"
+ }
+]

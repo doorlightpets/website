@@ -35,6 +35,7 @@ article{border-top:1px solid var(--line);padding-top:8px;margin-top:28px} articl
 .ask h2{margin:0 0 6px!important;font-size:19px!important} .ask p{margin:0}
 .others{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px} .others a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;color:var(--ink);font-size:15px;background:var(--surface)}
 bdi{unicode-bidi:isolate;display:inline-block;max-width:100%}
+.startnote{background:#FFEBC7;color:#13213C;border-radius:14px;padding:14px 18px;margin:0 0 24px} .startnote a{color:#13213C;font-weight:600}
 """
 
 SCRIPT = """<script>
@@ -107,6 +108,13 @@ def page(title_en, title_ar, desc, body_en, body_ar, depth):
 """
 
 
+START = {
+    'en': '<p class="startnote"><strong>Joining Doorlight?</strong> <a href="/start/">Follow the step-by-step guide</a> to register and add your animals.</p>',
+    'ar': '<p class="startnote"><strong>تنضمّون إلى دورلايت لأول مرة؟</strong> <a href="/start/">اتّبعوا الدليل خطوة بخطوة</a> لتسجيل جهة الإنقاذ وإضافة حيواناتكم.</p>',
+}
+START_PAGES = ('rescues', 'independent-rescuers')
+
+
 def ask(lang):
     u = UI[lang]
     return (f'<section class="ask"><h2>{u["question"]}</h2><p>{u["email"]} '
@@ -119,7 +127,7 @@ def build():
     for lang in ('en', 'ar'):
         u = UI[lang]
         cards = ''.join(f'<a class="card" href="/help/{p["slug"]}/"><h2>{p[lang]["name"]}</h2><p>{p[lang]["card"]}</p></a>' for p in PERSONAS)
-        parts[lang] = f'<h1>{u["title"]}</h1><p class="lede">{u["lede"]}</p><div class="cards">{cards}</div>{ask(lang)}'
+        parts[lang] = f'<h1>{u["title"]}</h1><p class="lede">{u["lede"]}</p>{START[lang]}<div class="cards">{cards}</div>{ask(lang)}'
     os.makedirs(os.path.join(ROOT, 'help'), exist_ok=True)
     open(os.path.join(ROOT, 'help', 'index.html'), 'w', encoding='utf-8').write(
         page(UI['en']['title'], UI['ar']['title'], 'Help for adopters, rescues and shelters, independent rescuers, and vets using Doorlight.', parts['en'], parts['ar'], 1))
@@ -134,7 +142,7 @@ def build():
             body = ''.join(f'<article id="{lang}-{i}"><h2>{html.escape(t)}</h2>{blocks(b, lang)}</article>' for i, t, b in arts)
             others = ''.join(f'<a href="/help/{o["slug"]}/">{o[lang]["name"]}</a>' for o in PERSONAS if o is not p)
             parts[lang] = (f'<p class="crumb"><a href="/help/">{u["help"]}</a></p><h1>{p[lang]["name"]}</h1>'
-                           f'<p class="lede">{inline(p[lang]["intro"], lang)}</p>{toc}{body}{ask(lang)}'
+                           f'<p class="lede">{inline(p[lang]["intro"], lang)}</p>{START[lang] if p["slug"] in START_PAGES else ""}{toc}{body}{ask(lang)}'
                            f'<p style="margin-top:28px;font-weight:600">{u["others"]}</p><div class="others">{others}</div>')
         d = os.path.join(ROOT, 'help', p['slug'])
         os.makedirs(d, exist_ok=True)

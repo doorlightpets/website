@@ -53,6 +53,7 @@ main.doc .wrap{max-width:760px}
 .form button{width:100%;min-height:52px;margin-top:14px;border:0;border-radius:14px;background:#13213C;color:#FFF6E6;font:600 16px Alexandria,system-ui,sans-serif;cursor:pointer}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .form button{background:#FFB547;color:#13213C}}
 .form button.danger{background:#B42318;color:#fff}
+.form button:disabled{opacity:.6;cursor:progress}
 .msg{margin-top:16px;font-weight:600}
 [hidden]{display:none!important}
 </style>
@@ -105,8 +106,11 @@ main.doc .wrap{max-width:760px}
     say(''); show('step-confirm');
   };
   $('delete').onclick = async () => {
+    const btn = $('delete');
+    if (btn.disabled) return;
+    btn.disabled = true; btn.setAttribute('aria-busy', 'true');
     const { error } = await db.functions.invoke('delete-account', { method: 'POST' });
-    if (error) return say('Something went wrong. Email hello@doorlightpets.com and we’ll delete it for you.');
+    if (error) { btn.disabled = false; btn.removeAttribute('aria-busy'); return say('Something went wrong. Email hello@doorlightpets.com and we’ll delete it for you.'); }
     await db.auth.signOut();
     show(''); say('Your account has been deleted.');
   };
